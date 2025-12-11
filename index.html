@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muro Colaborativo - Git Fair</title>
+    <style>
+        body {
+            background-color: #0d1117; /* Fondo oscuro GitHub */
+            color: #58a6ff; /* Azul neón */
+            font-family: 'Courier New', Courier, monospace;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 { color: #ffffff; border-bottom: 2px solid #238636; padding-bottom: 10px; }
+        .instrucciones { color: #8b949e; font-size: 0.9em; margin-bottom: 30px; }
+        
+        /* El Muro de Firmas */
+        #muro {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        /* Cada tarjeta de firma */
+        .firma {
+            background-color: #161b22;
+            border: 1px solid #30363d;
+            padding: 15px;
+            border-radius: 6px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+            transition: transform 0.2s;
+        }
+        .firma:hover { transform: scale(1.05); border-color: #58a6ff; }
+        .nombre { font-size: 1.5em; font-weight: bold; color: #238636; } /* Verde Git */
+        .mensaje { color: #c9d1d9; margin-top: 5px; font-style: italic; }
+    </style>
+</head>
+<body>
+
+    <h1>GIT COLLABORATIVE WALL</h1>
+    <p class="instrucciones">proyecto_feria $ git commit -m "Tu nombre aquí"</p>
+
+    <div id="muro">
+        <div class="firma">
+            <div class="nombre">Admin</div>
+            <div class="mensaje">¡Primer commit del sistema!</div>
+        </div>
+
+        </div>
+
+</body>
+</html>
